@@ -48,7 +48,7 @@ footer{max-width:760px;margin:0 auto;padding:20px;color:var(--muted);font-size:1
 <h2>Summary</h2>
 <ul>
 <li>Truenight analyzes sleep sounds <strong>on your phone</strong>. We do not send your original audio to our servers.</li>
-<li>Saving snore clips is <strong>off by default</strong>. If you turn it on, clips are encrypted, stay on your phone, and are deleted after 7 days.</li>
+<li>Saving severe-moment clips is <strong>off by default</strong>. If you turn it on, only severe moments (strong snoring, long breathing-pause-like gaps) are saved as 10-30 second clips, encrypted on your phone and deleted after 7 days.</li>
 <li>Truenight has <strong>no account and no server for your app data</strong>. Your sleep records stay on your device.</li>
 <li>We do not sell your personal data, and we do not provide it to third parties for their own purposes.</li>
 <li>Truenight is <strong>not a medical device</strong>. All results are estimates.</li>
@@ -63,27 +63,29 @@ footer{max-width:760px;margin:0 auto;padding:20px;color:var(--muted);font-size:1
 <ul>
 <li>The microphone is used for a sleep session that you start. It stops when the session ends.</li>
 <li>All audio analysis happens on your device. <strong>Original audio is never sent to our servers.</strong></li>
-<li>Unless you turn on snore clips, audio is discarded after it is analyzed. Only the estimates are kept.</li>
+<li>Unless you turn on severe-moment recording, audio is discarded after it is analyzed. Only the estimates are kept.</li>
 <li>You can turn off microphone access at any time in your phone&#x27;s settings. Sound-based measurement will then stop working.</li>
 </ul>
-<h3>Snore clips (optional, off by default)</h3>
+<h3>Severe-moment clips (optional, off by default)</h3>
 <ul>
-<li>Clips are saved only if you turn this feature on.</li>
-<li>Clips are encrypted and stored only on your device. They are never uploaded.</li>
-<li>Clips are deleted automatically after 7 days. You can delete them sooner at any time.</li>
+<li>Clips are saved only if you turn this feature on. The App does not record everything: only severe moments — strong snoring, a long breathing-pause-like gap, or a loud gasp after one — are saved, 10 to 30 seconds each. Mild moments are never recorded.</li>
+<li>Nothing is saved while someone else shares your bed or the source of the sound is uncertain.</li>
+<li>Clips are encrypted and stored only on your device. They are never uploaded and are excluded from device backup.</li>
+<li>Clips are deleted automatically after 7 days. You can delete them sooner at any time. At most 60 clips are kept.</li>
 <li>If the App suspects that a clip contains speech, it discards the whole clip. Speech detection is not perfect, so a clip may still contain voices.</li>
+<li>A clip is not a diagnosis. It is for listening back and, if you are worried, as a reference when you talk to a clinician.</li>
 </ul>
 <h3>Other people in the room</h3>
 <p>The microphone can pick up sounds made by other people, such as a bed partner.</p>
 <ul>
-<li>Please tell them and get their agreement before you use the App, especially before you turn on snore clips. Some places require consent to record.</li>
+<li>Please tell them and get their agreement before you use the App, especially before you turn on severe-moment recording. Some places require consent to record.</li>
 <li>When someone else shares your bed or room, the App leaves snoring out of your personal score and shows only statistics for the whole room. It does not try to identify who made a sound.</li>
 <li>Please do not use the App where it would record a child.</li>
 </ul>
 <h2>4. What we process, why, and for how long</h2>
 <div class="table-wrap"><table><thead><tr><th>Data</th><th>Purpose</th><th>Where it is stored</th><th>How long it is kept</th></tr></thead><tbody>
 <tr><td>Live microphone audio</td><td>Estimate snoring, breathing, movement</td><td>Processed on your device only</td><td>Discarded after analysis</td></tr>
-<tr><td>Snore clips (only if turned on)</td><td>Let you listen back</td><td>Your device, encrypted</td><td>7 days, or until you delete them</td></tr>
+<tr><td>Severe-moment clips (only if turned on)</td><td>Listen back; reference for a clinician</td><td>Your device, encrypted, excluded from backup</td><td>7 days, or until you delete them</td></tr>
 <tr><td>Sleep records (times, estimates, scores, room statistics)</td><td>Show your sleep history</td><td>Local database on your device</td><td>Until you delete them or remove the App</td></tr>
 <tr><td>App settings, consent choices, habit tags</td><td>Run the App as you chose; on-device coach</td><td>Your device only</td><td>Until you delete them or remove the App</td></tr>
 <tr><td>Purchase status (product, expiry date)</td><td>Unlock paid features and restore purchases</td><td>Your device; billing records are held by Apple or Google</td><td>On your device until you remove the App; store records under the store's policy and applicable law</td></tr>
@@ -93,7 +95,7 @@ footer{max-width:760px;margin:0 auto;padding:20px;color:var(--muted);font-size:1
 <p>We do not collect your location, contacts, or photos, and we do not use advertising identifiers.</p>
 <h3>Health-related data</h3>
 <p>Sleep sounds and sleep estimates can reveal information about your health. We treat them as <strong>sensitive (special category) data</strong>. We ask for your <strong>separate, explicit consent</strong> before your first measurement. You can withdraw consent at any time in the App's settings or your phone's permission settings. Withdrawing does not affect processing that happened before.</p>
-<p>If you refuse consent, the features that need that data will not work. Refusing optional features (snore clips, health platform connection) does not stop you from using the basic features.</p>
+<p>If you refuse consent, the features that need that data will not work. Refusing optional features (severe-moment clips, health platform connection) does not stop you from using the basic features.</p>
 <p>We do not use your data for advertising, marketing, data mining, or training AI models.</p>
 <h3>AI coach and habit tags</h3>
 <p>The AI coach runs entirely on your device using pre-written templates matched to your results. No sleep data, audio, or habit information is sent to external AI services. Habit tags you log (such as caffeine, alcohol, exercise, naps, late meals, and stress) are stored on your device and used only to show how they line up with your nights. A link is not proof of cause.</p>
@@ -126,7 +128,7 @@ footer{max-width:760px;margin:0 auto;padding:20px;color:var(--muted);font-size:1
 <p>We do not use third-party analytics, advertising, or crash-reporting tools in the App.</p>
 <h2>10. How to delete your data</h2>
 <div class="table-wrap"><table><thead><tr><th>What</th><th>How</th></tr></thead><tbody>
-<tr><td>One snore clip or all clips</td><td>In the App's settings</td></tr>
+<tr><td>One severe-moment clip or all clips</td><td>In the App's settings</td></tr>
 <tr><td>One night or all sleep records on your device</td><td>In the App's settings</td></tr>
 <tr><td>Everything on your device</td><td>Delete all data in the App, or remove the App</td></tr>
 </tbody></table></div>
@@ -138,7 +140,7 @@ footer{max-width:760px;margin:0 auto;padding:20px;color:var(--muted);font-size:1
 <li>Copies may remain in phone backups that you control. Snore clips are excluded from device backup.</li>
 </ul>
 <h2>11. Security</h2>
-<p>We use measures that fit the sensitivity of the data, including on-device processing and encryption of saved snore clips. No system is completely secure. If a data breach happens, we will notify you and the authorities as the law requires.</p>
+<p>We use measures that fit the sensitivity of the data, including on-device processing and encryption of saved severe-moment clips. No system is completely secure. If a data breach happens, we will notify you and the authorities as the law requires.</p>
 <p>Sleep scores are automated estimates. We do not use them to make decisions that have legal or similarly significant effects on you.</p>
 <h2>12. Your rights</h2>
 <p>Depending on where you live, you can ask us to:</p>
@@ -153,7 +155,7 @@ footer{max-width:760px;margin:0 auto;padding:20px;color:var(--muted);font-size:1
 <p>You can do most of this inside the App. For other requests, email <a href="mailto:truesleep3@gmail.com">truesleep3@gmail.com.</a> We may need to confirm your identity. You may use an authorized agent or legal representative. We will not treat you worse for using your rights.</p>
 <h2>13. European Economic Area and United Kingdom (GDPR / UK GDPR)</h2>
 <div class="table-wrap"><table><thead><tr><th>Processing</th><th>Legal basis</th></tr></thead><tbody>
-<tr><td>Sleep measurement, snore clips, health platform connection</td><td>Explicit consent (Art. 6(1)(a) and 9(2)(a))</td></tr>
+<tr><td>Sleep measurement, severe-moment clips, health platform connection</td><td>Explicit consent (Art. 6(1)(a) and 9(2)(a))</td></tr>
 <tr><td>Purchases</td><td>Contract (Art. 6(1)(b)) and legal obligation (Art. 6(1)(c))</td></tr>
 <tr><td>Support and security</td><td>Legitimate interests in answering users and protecting the service (Art. 6(1)(f))</td></tr>
 </tbody></table></div>
